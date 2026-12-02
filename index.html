@@ -73,9 +73,10 @@ footer p{margin:0 0 6px;max-width:46em}
 footer .links{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0 0}
 footer .links a{font-weight:600}
 .ph{display:inline-block;padding:0 6px;border:1px dashed var(--coral);border-radius:6px;color:var(--deep);background:var(--surface);font-size:.92em;font-weight:600;line-height:1.5;white-space:nowrap}
-footer .bizline{line-height:2.1;margin:0 0 2px}
+footer .biz{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0 0;padding:0;font-size:12.5px}
+footer .biz li{white-space:nowrap}
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding:40px 0 30px;gap:28px}.cards{grid-template-columns:1fr 1fr}.principles{grid-template-columns:1fr}ol.flow{grid-template-columns:1fr 1fr}.legal{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.cards,ol.flow,.legal{grid-template-columns:1fr}nav.site{gap:12px}.card-nyang{padding:22px}.cta{flex-direction:column;align-items:stretch}.cta .btn{text-align:center}}
+@media(max-width:520px){.cards,ol.flow,.legal{grid-template-columns:1fr}footer .biz{flex-direction:column;gap:4px}nav.site{gap:12px}.card-nyang{padding:22px}.cta{flex-direction:column;align-items:stretch}.cta .btn{text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -189,9 +190,14 @@ footer .bizline{line-height:2.1;margin:0 0 2px}
   <div class="fbrand">도로냥 DORONYANG</div>
   <p>오늘의 쇼핑이 길냥이의 내일로.</p>
   <p>현재 정식 출시 준비 중입니다. 제휴 쇼핑몰과 적립 조건은 실제 제공 시점의 앱 안내를 기준으로 합니다.</p>
-  <p class="bizline">상호 <span class="ph">오너 확인 필요: 상호</span> · 대표 <span class="ph">오너 확인 필요: 대표자명</span> · 사업자등록번호 <span class="ph">오너 확인 필요: 사업자등록번호</span></p>
-  <p class="bizline">사업장 주소 <span class="ph">오너 확인 필요: 주소</span> · 고객지원 <span class="ph">오너 확인 필요: 지원 이메일</span></p>
-  <p class="bizline">개인정보 보호책임자 <span class="ph">오너 확인 필요: 성명·직위</span></p>
+  <ul class="biz">
+    <li>상호 <span class="ph">오너 확인 필요: 상호</span></li>
+    <li>대표 <span class="ph">오너 확인 필요: 대표자명</span></li>
+    <li>사업자등록번호 <span class="ph">오너 확인 필요: 사업자등록번호</span></li>
+    <li>사업장 주소 <span class="ph">오너 확인 필요: 주소</span></li>
+    <li>고객지원 <span class="ph">오너 확인 필요: 지원 이메일</span></li>
+    <li>개인정보 보호책임자 <span class="ph">오너 확인 필요: 성명·직위</span></li>
+  </ul>
   <div class="links">
     <a href="privacy.html">개인정보처리방침</a>
     <a href="terms.html">이용약관</a>
