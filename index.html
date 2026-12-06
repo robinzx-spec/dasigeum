@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="도로냥 — 제휴 쇼핑으로 받은 수수료의 일부를 길고양이 돌봄에 잇는 서비스를 준비하고 있습니다. 1냥 = 1원 상당, 현금 출금 없이 기프티콘 교환과 길냥이 지원으로 사용합니다.">
+<meta name="description" content="도로냥 — 쇼핑·출석·미션으로 모은 냥을 길냥이에게 기부하는 서비스입니다. 모인 냥이 일정 금액 이상 모이면 길고양이의 사료·치료·TNR·구조에 실제로 쓰입니다. 1냥 = 1원 상당, 현금 출금 없이 길냥이 기부와 기프티콘 교환에 사용합니다.">
 <meta name="theme-color" content="#F7F4EE">
-<title>도로냥 | 오늘의 쇼핑이 길냥이의 내일로</title>
+<title>도로냥 | 모은 냥을 길냥이에게 — 길고양이 기부 쇼핑 리워드</title>
 <style>
 :root{--bg:#F7F4EE;--surface:#FFFDF9;--ink:#2F2A26;--muted:#746B63;--line:#E7DED2;--coral:#C97B63;--deep:#754735;--tint:#F2E8DD;--sage:#6F8B6D}
 *{box-sizing:border-box}
@@ -50,7 +50,7 @@ section{padding:42px 0}
 .section-head{max-width:44em;margin:0 auto 26px;text-align:center}
 .section-head h2{margin:0 0 10px;font-size:clamp(24px,3.4vw,31px);letter-spacing:-1px;font-weight:800}
 .section-head p{margin:0;color:var(--muted);font-size:15.5px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
 .use-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .use{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 16px 16px;text-align:center;display:flex;flex-direction:column;align-items:center}
@@ -79,6 +79,27 @@ ol.flow span{color:var(--muted);font-size:13px}
 .legal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:6px}
 .legal a{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;font-weight:700;font-size:14px;text-decoration:none}
 .legal a:hover{border-color:var(--coral)}
+.purpose{background:var(--deep);color:#FFF9F1;border-radius:28px;padding:38px 34px 34px;box-shadow:0 18px 46px rgba(117,71,53,.16)}
+.purpose .tag{display:inline-block;background:rgba(255,253,249,.14);border:1px solid rgba(255,253,249,.3);color:#FBEFE2;border-radius:99px;padding:5px 13px;font-size:12.5px;font-weight:800;letter-spacing:.04em}
+.purpose h2{margin:14px 0 10px;font-size:clamp(23px,3.5vw,33px);line-height:1.32;letter-spacing:-1px;font-weight:800;color:#FFF9F1}
+.purpose h2 em{font-style:normal;color:#F3C9A8}
+.purpose .lead2{margin:0;font-size:16px;line-height:1.75;color:#EAD9CB;max-width:42em}
+.purpose-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0 0;padding:0;list-style:none;counter-reset:pf}
+.purpose-flow li{counter-increment:pf;background:rgba(255,253,249,.08);border:1px solid rgba(255,253,249,.16);border-radius:16px;padding:14px 16px;font-size:13.5px;line-height:1.6;color:#EAD9CB}
+.purpose-flow li::before{content:"STEP " counter(pf);display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:#F3C9A8;margin-bottom:4px}
+.purpose-flow strong{display:block;color:#FFF9F1;font-size:15px;margin-bottom:2px}
+.causes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;padding:0;list-style:none}
+.causes li{border:1px solid rgba(255,253,249,.3);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700;color:#FBEFE2}
+.purpose .note{color:#D9C3B3;margin-top:16px}
+.facts li.goal{background:var(--tint);border-top:0;border-radius:12px;padding:10px 12px;margin:0 0 6px}
+.facts li.goal .k,.facts li.goal .v{color:var(--deep)}
+.facts li.goal .v{font-weight:800}
+.card.featured{grid-column:span 2;background:var(--tint);border-color:#DEC3AE}
+.card .badge{display:inline-block;margin-bottom:8px;background:var(--deep);color:#FFF9F1;border-radius:99px;padding:3px 11px;font-size:11.5px;font-weight:800;letter-spacing:.04em}
+.card.featured h3{font-size:19px}
+.card.featured p{font-size:14.5px;color:#5C4A3F}
+.use-tag{display:inline-block;background:var(--deep);color:#FFF9F1;border-radius:99px;padding:2px 10px;font-size:11px;font-weight:800;letter-spacing:.04em;margin-bottom:7px}
+.use-cause{border-color:#D8B79F;background:#FFF8F0}
 footer{border-top:1px solid var(--line);margin-top:30px;padding:32px 0 56px;color:var(--muted);font-size:13px}
 footer .fbrand{font-weight:800;color:var(--ink);font-size:16px;margin-bottom:6px}
 footer p{margin:0 0 6px;max-width:46em}
@@ -87,7 +108,8 @@ footer .links a{font-weight:600}
 footer .biz{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0 0;padding:0;font-size:12.5px}
 footer .biz li{white-space:nowrap}
 @media(max-width:860px){.hero{grid-template-columns:1fr;grid-template-areas:"mascot" "copy" "card";padding:26px 0 30px;gap:14px}.hero-mascot img{width:196px;max-width:48%}.card-nyang{width:100%;max-width:520px;margin:0 auto}.cards{grid-template-columns:1fr 1fr}.principles{grid-template-columns:1fr}ol.flow{grid-template-columns:1fr 1fr}.legal{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){section{padding:32px 0}.cards,ol.flow,.legal{grid-template-columns:1fr}footer .biz{flex-direction:column;gap:4px}nav.site{gap:12px}.card-nyang{padding:22px}.cta{flex-direction:column;align-items:stretch}.cta .btn{text-align:center}.hero-mascot img{width:168px}.use-grid{grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}.use{flex-direction:row;align-items:center;gap:14px;text-align:left;background:transparent;border:0;border-radius:0;padding:12px 14px}.use+.use{border-top:1px solid var(--line)}.use img{height:66px;margin:0;flex:0 0 auto}.use h3{font-size:15.5px}.use p{font-size:12.5px;margin-top:2px}.section-head{margin-bottom:20px}footer .biz li{white-space:normal}}
+@media(max-width:860px){.purpose{padding:30px 24px 28px;border-radius:22px}.purpose-flow{grid-template-columns:1fr}.card.featured{grid-column:span 2}}
+@media(max-width:520px){section{padding:32px 0}.cards,ol.flow,.legal,.purpose-flow{grid-template-columns:1fr}.card.featured{grid-column:span 1}footer .biz{flex-direction:column;gap:4px}nav.site{gap:12px}.card-nyang{padding:22px}.cta{flex-direction:column;align-items:stretch}.cta .btn{text-align:center}.hero-mascot img{width:168px}.use-grid{grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}.use{flex-direction:row;align-items:center;gap:14px;text-align:left;background:transparent;border:0;border-radius:0;padding:12px 14px}.use+.use{border-top:1px solid var(--line)}.use img{height:66px;margin:0;flex:0 0 auto}.use h3{font-size:15.5px}.use p{font-size:12.5px;margin-top:2px}.section-head{margin-bottom:20px}footer .biz li{white-space:normal}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -97,6 +119,7 @@ footer .biz li{white-space:nowrap}
 <header class="site">
   <a class="brand" href="./"><strong>도로냥</strong><span>DORONYANG</span></a>
   <nav class="site" aria-label="주요 메뉴">
+    <a href="#give">길냥이 기부</a>
     <a href="#about">서비스 소개</a>
     <a href="#how">이용 방법</a>
     <a href="#nyang">냥 안내</a>
@@ -108,14 +131,14 @@ footer .biz li{white-space:nowrap}
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="eyebrow">길고양이와 함께하는 쇼핑</p>
-      <h1 id="hero-title">오늘의 쇼핑이<br><em>길냥이의 내일로.</em></h1>
-      <p class="lead">도로냥은 제휴 쇼핑으로 발생한 수수료의 일부를 길고양이 돌봄에 잇는 서비스를 준비하고 있습니다. 쇼핑으로 모은 <strong>냥</strong>은 기프티콘 교환과 길냥이 지원에 사용합니다.</p>
+      <p class="eyebrow">길고양이를 위한 쇼핑 리워드</p>
+      <h1 id="hero-title">모은 냥을,<br><em>길냥이에게.</em></h1>
+      <p class="lead">도로냥은 쇼핑·출석·미션으로 모은 <strong>냥</strong>을 길냥이에게 <strong>기부</strong>하는 것이 목적인 서비스입니다. 회원이 모아 기부한 냥이 <strong>일정 금액 이상</strong> 모이면, 길고양이의 사료·치료·TNR·구조에 실제로 쓰입니다.</p>
       <div class="cta">
-        <a class="btn" href="#about">서비스 소개 보기</a>
+        <a class="btn" href="#give">도로냥의 목적 보기</a>
         <a class="btn ghost" href="#nyang">냥은 어떻게 쓰나요</a>
       </div>
-      <p class="note">현재 정식 출시 준비 중입니다. 실제 적립·교환·지원금 지급은 아직 제공되지 않습니다.</p>
+      <p class="note">현재 정식 출시 준비 중입니다. 기프티콘 교환과 길냥이 기부 집행은 계약·검증을 마친 뒤 앱에서 순서대로 엽니다.</p>
     </div>
     <figure class="hero-mascot">
       <img src="assets/tanyu/tanyu-hero.webp" alt="초록 스카프를 두른 도로냥 마스코트 탄유가 앞발을 들어 인사하고 있습니다" width="520" height="520">
@@ -124,47 +147,78 @@ footer .biz li{white-space:nowrap}
     <aside class="card-nyang" aria-labelledby="nyang-card-title">
       <h2 id="nyang-card-title">냥 한눈에 보기</h2>
       <ul class="facts">
+        <li class="goal"><span class="k">도로냥의 목적</span><span class="v">길냥이 기부</span></li>
         <li><span class="k">가치 기준</span><span class="v">1냥 = 1원 상당</span></li>
-        <li><span class="k">모으는 곳</span><span class="v">승인된 제휴 쇼핑</span></li>
-        <li><span class="k">쓰는 곳</span><span class="v">기프티콘 · 길냥이 지원</span></li>
+        <li><span class="k">모으는 곳</span><span class="v">제휴 쇼핑 · 출석 · 미션</span></li>
+        <li><span class="k">쓰는 곳</span><span class="v">길냥이 기부 · 기프티콘</span></li>
         <li><span class="k">현금 출금</span><span class="v">제공하지 않음</span></li>
       </ul>
       <p class="note">‘1원 상당’은 사용 가치의 기준이며, 교환 비율과 사용 조건은 공급사 계약과 정책 확정 후 앱에서 안내합니다.</p>
     </aside>
   </section>
 
+  <section id="give" aria-labelledby="give-title">
+    <div class="purpose">
+      <span class="tag">도로냥의 목적</span>
+      <h2 id="give-title">모은 냥이 <em>일정 금액 이상</em> 모이면,<br>길냥이를 위해 실제로 기부됩니다.</h2>
+      <p class="lead2">도로냥은 쇼핑·출석·미션으로 냥을 모으고, 그 냥을 길냥이에게 기부하도록 만든 서비스입니다. 기프티콘 교환은 함께 두는 선택지이고, 도로냥이 이 서비스를 만드는 이유는 길냥이 기부입니다.</p>
+      <ol class="purpose-flow">
+        <li><strong>냥을 모아요</strong>제휴 쇼핑·출석·설문·미션으로 냥을 모읍니다.</li>
+        <li><strong>기부로 모아요</strong>모은 냥을 기프티콘 대신 길냥이 기부로 보냅니다.</li>
+        <li><strong>일정 금액 이상 모이면</strong>사료·치료·TNR·구조에 실제로 쓰고, 확인된 기록만 공개합니다.</li>
+      </ol>
+      <ul class="causes" aria-label="기부가 쓰이는 곳">
+        <li>사료</li><li>치료·회복</li><li>중성화(TNR)</li><li>구조</li>
+      </ul>
+      <p class="note">기부 집행 기능은 준비 중입니다. 기준 금액과 집행 기관·방식은 확정되는 대로 앱과 이 페이지에서 안내하며, 확인되지 않은 금액이나 실적은 표시하지 않습니다.</p>
+    </div>
+  </section>
+
   <section id="about" aria-labelledby="about-title">
     <div class="section-head">
-      <h2 id="about-title">무엇을 준비하고 있나요</h2>
-      <p>쇼핑과 돌봄을 한 곳에서 이어가는 구조를 만들고 있습니다. 아래 기능은 설계와 검토 단계이며, 표시된 조건이 확정되기 전에는 실제 적립이나 발송을 진행하지 않습니다.</p>
+      <h2 id="about-title">도로냥이 하려는 일</h2>
+      <p>모은 냥을 길냥이에게 기부하는 구조를 만들고 있습니다. 아래 기능은 설계와 검토 단계이며, 조건이 확정되기 전에는 실제 집행을 진행하지 않습니다.</p>
     </div>
     <div class="cards">
-      <article class="card"><div class="ico" aria-hidden="true">🛍️</div><h3>제휴 쇼핑</h3><p>외부 쇼핑몰에서 평소처럼 구매하고, 구매자 리워드가 명시적으로 허용된 제휴몰에서만 적립 대상이 됩니다.</p></article>
-      <article class="card"><div class="ico" aria-hidden="true">🪙</div><h3>냥 적립</h3><p>제휴사가 구매 실적을 확인한 뒤 확정됩니다. 예정과 확정을 구분해 보여 드릴 예정입니다.</p></article>
+      <article class="card featured"><span class="badge">주 목적</span><div class="ico" aria-hidden="true">🐾</div><h3>길냥이 기부</h3><p>회원이 냥을 기부로 모으면, 일정 금액 이상 모였을 때 길고양이의 사료·치료·TNR·구조에 실제로 씁니다. 집행이 시작되면 지급·수령 증빙이 확인된 기록만 공개하고, 회사 재원으로 하는 지원과 회원이 기부한 냥은 나눠 기록합니다.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🛍️</div><h3>제휴 쇼핑</h3><p>토스쇼핑 등 제휴 쇼핑몰에서 평소처럼 구매하고, 구매자 리워드가 명시적으로 허용된 제휴몰에서만 적립 대상이 됩니다.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">📅</div><h3>매일 출석·설문</h3><p>매일 출석하면 5냥, 한 달 내내 출석하면 마지막 날 100냥 보너스를 드립니다. 오늘의 설문에 참여하면 설문별 적립량이 더해집니다.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🧩</div><h3>미션 적립소</h3><p>앱 설치·설문 같은 미션에 참여하고, 제휴사가 승인하면 냥으로 받습니다.</p></article>
       <article class="card"><div class="ico" aria-hidden="true">🎟️</div><h3>기프티콘 교환</h3><p>모은 냥을 모바일 교환권으로 바꾸는 기능을 준비하고 있습니다. 발행사 계약과 교환 조건 확정 후 제공합니다.</p></article>
-      <article class="card"><div class="ico" aria-hidden="true">🐾</div><h3>길냥이 지원</h3><p>구조·치료·TNR·사료·회복 분야에 냥을 사용하도록 선택하는 기능을 준비하고 있습니다.</p></article>
     </div>
   </section>
 
   <section id="how" aria-labelledby="how-title">
     <div class="steps">
-      <h2 id="how-title">제휴 쇼핑은 이렇게 이어집니다</h2>
-      <p>적립 여부와 시점은 각 제휴사의 인정 조건과 취소·반품 여부에 따라 달라집니다.</p>
+      <h2 id="how-title">냥은 이렇게 모여요</h2>
+      <p>제휴 쇼핑은 제휴사의 실적 확인을 거쳐 확정됩니다. 적립 여부와 시점은 각 제휴사의 조건과 취소·반품 여부에 따라 달라집니다.</p>
       <ol class="flow">
         <li><strong>쇼핑몰 선택</strong><span>앱의 제휴 쇼핑 목록에서 쇼핑몰을 고릅니다.</span></li>
         <li><strong>제휴 링크로 이동</strong><span>앱을 통해 해당 쇼핑몰로 이동합니다.</span></li>
         <li><strong>평소처럼 구매</strong><span>상품 선택과 결제는 쇼핑몰에서 진행합니다.</span></li>
         <li><strong>실적 확인 후 확정</strong><span>제휴사 확인을 거쳐 예정 냥이 확정됩니다.</span></li>
       </ol>
+      <ul class="fine">
+        <li>매일 출석하면 5냥, 한 달 내내 출석하면 마지막 날 100냥 보너스를 드립니다. 지금 받은 출석·설문 적립금은 이전 적립 기록에 더해지고, 새 냥으로 자동 전환되지 않습니다.</li>
+        <li>오늘의 설문은 참여를 마치면 설문별 적립량이 더해지고, 미션 적립소의 미션은 제휴사 승인 뒤 냥으로 들어오며, 그 냥으로 길냥이 기부를 선택할 수 있습니다.</li>
+      </ul>
     </div>
   </section>
 
   <section id="nyang" aria-labelledby="nyang-title">
     <div class="section-head">
       <h2 id="nyang-title">냥은 이렇게 쓰입니다</h2>
-      <p>현금 계좌 출금 없이, 모은 냥은 기프티콘 교환과 길냥이 지원으로 사용할 예정입니다.</p>
+      <p>현금 계좌 출금 없이, 모은 냥은 길냥이 기부와 기프티콘 교환에 사용합니다. 길냥이 기부가 도로냥의 목적입니다.</p>
     </div>
     <div class="use-grid">
+      <article class="use use-cause">
+        <img src="assets/tanyu/tanyu-support.webp" alt="" width="320" height="323" loading="lazy" decoding="async">
+        <div class="use-body">
+          <span class="use-tag">도로냥의 목적</span>
+          <h3>길냥이 기부</h3>
+          <p>모아서 기부한 냥이 일정 금액 이상 모이면 사료·치료·TNR·구조에 실제로 쓰입니다.</p>
+        </div>
+      </article>
       <article class="use">
         <img src="assets/tanyu/tanyu-gift.webp" alt="" width="320" height="270" loading="lazy" decoding="async">
         <div class="use-body">
@@ -172,16 +226,10 @@ footer .biz li{white-space:nowrap}
           <p>편의점·카페 등 모바일 교환권으로 바꿀 예정입니다.</p>
         </div>
       </article>
-      <article class="use">
-        <img src="assets/tanyu/tanyu-support.webp" alt="" width="320" height="323" loading="lazy" decoding="async">
-        <div class="use-body">
-          <h3>길냥이 지원</h3>
-          <p>구조·치료·TNR·사료·회복 중 원하는 곳에 사용할 예정입니다.</p>
-        </div>
-      </article>
     </div>
     <ul class="fine">
-      <li>교환·지원 기능은 아직 제공되지 않습니다. 화면에 보이는 상품과 냥 수량은 예시이며, 실제 가격·재고·발행처는 공급 계약 후 확정됩니다. 그전에는 냥 차감이나 쿠폰 발송을 하지 않습니다.</li>
+      <li>기부 집행과 기프티콘 교환은 아직 제공되지 않습니다. 화면에 보이는 상품과 냥 수량은 예시이며, 실제 가격·재고·발행처는 공급 계약 후 확정됩니다. 그전에는 냥 차감이나 쿠폰 발송, 기부금 집행을 하지 않습니다.</li>
+      <li>회원이 기부한 냥이 일정 금액 이상 모이면 실제 기부로 집행하며, 기준 금액과 집행 기관·방식은 확정되는 대로 안내합니다.</li>
       <li>회사 수익으로 하는 지원과 이용자가 냥으로 하는 지원은 별도 장부로 기록할 예정입니다.</li>
       <li>이전 버전의 포인트와 거래 기록은 새 냥으로 자동 전환되지 않고 별도로 보존됩니다. 기존 기록의 처리 방식은 확정 후 별도로 안내합니다.</li>
     </ul>
@@ -225,7 +273,7 @@ footer .biz li{white-space:nowrap}
     <li>서비스명 도로냥</li>
     <li>고객지원 <a href="mailto:doronyang.support@gmail.com">doronyang.support@gmail.com</a> (이메일 문의 전용)</li>
     <li>개인정보 보호책임자 임의진</li>
-    <li>이용약관·개인정보처리방침 시행일 2026년 12월 2일</li>
+    <li>이용약관·개인정보처리방침 시행일 2026년 12월 7일</li>
   </ul>
   <div class="links">
     <a href="privacy.html">개인정보처리방침</a>
